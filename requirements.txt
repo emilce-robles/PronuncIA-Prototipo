@@ -1,0 +1,8 @@
+streamlit
+librosa
+numpy
+scipy
+soundfile
+pydub
+matplotlib
+gtts

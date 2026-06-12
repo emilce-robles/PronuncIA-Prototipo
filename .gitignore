@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+usuario/
+sinteticos/
+
+appinicial.py
+notas.txt
+
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
